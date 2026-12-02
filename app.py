@@ -18,10 +18,10 @@ def load_data():
   cabang = pd.read_excel(file, sheet_name="Dimensi Cabang")
   fakta = pd.read_excel(file, sheet_name="Dimensi Penjualan")
   #menggabungkan tabel
-data = fakta.marge(waktu, on="ID Waktu", validate="many_to_one")
-data = data.marge(produk, on="ID Produk", validate="many_to_one")
-data = fakta.marge(cabang, on="ID Cabang", validate="many_to_one")
-return data
+  data = fakta.marge(waktu, on="ID Waktu", validate="many_to_one")
+  data = data.marge(produk, on="ID Produk", validate="many_to_one")
+  data = fakta.marge(cabang, on="ID Cabang", validate="many_to_one")
+  return data
 data = load_data()
 
 # Membuat Filter Dashboard
