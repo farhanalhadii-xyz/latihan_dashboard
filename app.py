@@ -60,7 +60,7 @@ col1, col2 = st.columns(2)
 with coll:
     st.subheader ("Tren Penjualan Bulanan")
     st.caption ("Dalam juta rupiah")
-    fig1 = px.line(bulanan, x-"Bulan", y="Penjualan (Juta)", markers=True, text-"Penjualan (Juta)")
+    fig1 = px.line(bulanan, x="Bulan", y="Penjualan (Juta)", markers=True, text="Penjualan (Juta)")
     figl.update_traces(line_color="#4389cc", fill="tozeroy", fillcolor="rgba(67,137,204,0.12)", texttemplate-"%{text:.1f}", textposition="top center", cliponaxis=False) 
     fig1.update_layout (height=350,xaxis_title=None,yaxis_title=None,margin=dict(l=10,r=15, t=30,b=15), yaxis_rangemode="tozero")
     st.plotly_chart(fig1, width-"stretch")
